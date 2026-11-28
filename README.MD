@@ -6,6 +6,10 @@ Alunos:
 data: 
 23/10/2026
 
+## Dashboard
+
+![Dashboard](dashboard.png)
+
 ## Desenho do projeto
 
 ![Desenho do projeto](desenho_projeto.png)
